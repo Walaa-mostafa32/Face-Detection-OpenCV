@@ -1,9 +1,7 @@
 import cv2
 
-# بسمحلها تاخد اكسس من الجهاز انها تفتح كاميرا
 cap = cv2.VideoCapture(0)
 
-# بستخدمه علشان يحلل او يكشف الوشوش
 face_cascade = cv2.CascadeClassifier(
     cv2.data.haarcascades + "haarcascade_frontalface_default.xml"
 )
